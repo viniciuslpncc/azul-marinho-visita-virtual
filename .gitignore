@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs / temporários
+*.log
+Thumbs.db
